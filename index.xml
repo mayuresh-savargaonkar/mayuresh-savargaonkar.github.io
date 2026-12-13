@@ -1,434 +1,166 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Mayuresh Savargaonkar</title>
-    <link>https://mayuresh-savargaonkar.github.io/</link>
-      <atom:link href="https://mayuresh-savargaonkar.github.io/index.xml" rel="self" type="application/rss+xml" />
-    <description>Mayuresh Savargaonkar</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 21 Jun 2024 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>https://mayuresh-savargaonkar.github.io/media/icon_hu03f0715a26910b6acfc0d853c045da1e_34977_512x512_fill_lanczos_center_3.png</url>
-      <title>Mayuresh Savargaonkar</title>
-      <link>https://mayuresh-savargaonkar.github.io/</link>
-    </image>
-    
-    <item>
-      <title>Recent Posts</title>
-      <link>https://mayuresh-savargaonkar.github.io/posts/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/posts/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Accomplish&amp;shy;ments</title>
-      <link>https://mayuresh-savargaonkar.github.io/accomplishments/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/accomplishments/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Popular Topics</title>
-      <link>https://mayuresh-savargaonkar.github.io/tags/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/tags/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Customer Focussed Key Performance Indicators of Electric Vehicle Charging</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/kpi/</link>
-      <pubDate>Fri, 21 Jun 2024 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/kpi/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Implementation Guide for Minimum Required Error Codes in Electric Vehicle Charging Infrastructure</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/mrec_impl/</link>
-      <pubDate>Fri, 29 Sep 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/mrec_impl/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>The ChargeX Consortium publishes its first report!</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/mrec/</link>
-      <pubDate>Sat, 16 Sep 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/mrec/</guid>
-      <description>&lt;p&gt;The flexibility offered by the Open Charge Point Protocol (OCPP) through the introduction of custom error codes also creates its own set of challenges. While the integration of custom error codes allows for enhanced granularity, it also introduces inconsistencies and fragmentation within the overarching diagnostic reporting system. Consequently, these custom error codes add an additional layer of complexity to the already intricate tasks of error reporting, diagnostics, and resolution. The variation in the definition of custom error codes makes it difficult to assess which entity in the charging ecosystem is responsible to correct errors and hinders the implementation of uniform error handling procedures across diverse charging stations and management systems. This results in prolonged resolution times and increased maintenance costs, resulting in decreased charging reliability. The challenge of charging reliability can be a significant obstacle to the widespread adoption of EVs, emphasizing the urgent need for a more robust approach to error handling across the EV charging ecosystem.&lt;/p&gt;
-&lt;p&gt;In this work, we tried delve deeper into this problem and recommend a set of error codes that (ideally) should be implemented by all concerned players in the EV charging ecosystem. This will help us all talk the same language and therefore improve the overall reliability of the EV charging ecosystem and take a step into the exciting EV future of the USA!&lt;/p&gt;
-&lt;p&gt;More details can be see at this &lt;a href=&#34;https://inl.gov/content/uploads/2023/07/ChargeX_MREC_Rev5_09.12.23.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;exclusive page&lt;/a&gt;!&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Recommendations for Minimum Required Error Codes</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/mrec/</link>
-      <pubDate>Fri, 15 Sep 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/mrec/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Orthogonal Autoencoder for Long-Term State-of-Charge Forecasting of Li-ion Battery Cells</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/oagnn/</link>
-      <pubDate>Tue, 25 Jul 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/oagnn/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>We won the best paper award!</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</link>
-      <pubDate>Wed, 21 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</guid>
-      <description>&lt;p&gt;Excited to announce that our team has been awarded the Best Student Paper at the 2023 IEEE Transportation Electrification Conference &amp;amp; Expo (ITEC) 🏆.&lt;/p&gt;
-&lt;p&gt;Kudos to Wael Hassanieh for leading this paper. We continue to make vital contributions to our research on deep orthogonal encodings for long-term forecasting, a crucial step forward in pre-deployment battery cell quality assessment!&lt;/p&gt;
-&lt;p&gt;More details of the paper can be see &lt;a href=&#34;https://ieeexplore.ieee.org/abstract/document/10186948&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Custom AI Architectures for Predictive Analytics Using Bayesian Statistics and Deep Learning</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/thesis/</link>
-      <pubDate>Wed, 26 Apr 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/thesis/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Uncorrelated Sparse Autoencoder With Long Short-Term Memory for State-of-Charge Estimations in Lithium-Ion Battery Cells</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/usal/</link>
-      <pubDate>Wed, 23 Nov 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/usal/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Informs Annual Meeting 2022</title>
-      <link>https://mayuresh-savargaonkar.github.io/talk/informs-annual-meeting-2022/</link>
-      <pubDate>Sat, 15 Oct 2022 10:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/talk/informs-annual-meeting-2022/</guid>
-      <description>&lt;p&gt;This talk was presented at the INFORMS Annual Meeting and was sponsored by the QSR division. Thank you all for attending!&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>I got the Difference Maker award!</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/difference_maker/</link>
-      <pubDate>Mon, 08 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/difference_maker/</guid>
-      <description>&lt;p&gt;I want to thank the University of Michigan-Dearborn for recognizing me as a 2022 Difference Maker! I am the only graduate student winner for this year! I am truly humbled and honored to receive this prestigious award. I am deeply grateful to my advisor Professor Abdallah Chehade for his positive and continuous guidance.&lt;/p&gt;
-&lt;p&gt;My research on the safety of autonomous and connected vehicles is creating a difference! I try explaining some aspects in this &lt;a href=&#34;https://www.youtube.com/watch?v=liHkUn6GrnE&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;interview&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;More details can be see at this &lt;a href=&#34;https://michigandifferencemakers.com/mayuresh_savargaonkar&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;exclusive page&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;About the award:&lt;/p&gt;
-&lt;p&gt;Annually UM-Dearborn selects student Difference Makers who are at the forefront of their fields. Nominated by faculty and staff, these individuals aren&amp;rsquo;t just outstanding students and alumni, they embody academic and professional achievement, integrity and leadership.&lt;/p&gt;
-&lt;p&gt;Go Blue! Go Dearborn!&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>I Tried Lane Centering!</title>
-      <link>https://mayuresh-savargaonkar.github.io/project/deepicar/</link>
-      <pubDate>Mon, 18 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/project/deepicar/</guid>
-      <description>&lt;hr&gt;
-&lt;center&gt; Introduction &lt;/center&gt;
-&lt;img alt=&#34;&#34; src=&#34;LKAS.gif&#34; align=&#34;center&#34; /&gt;
-&lt;p&gt;Autonomous vehicles have always intrigued me! Until today, I was fortunate to align and work along with excellent minds at the University of Michigan and Ford Motor Company. Although I have a some experience with AV stacks, I never played with hardware - until now.&lt;/p&gt;
-&lt;p&gt;This project was made possible by awesome guides by &lt;a href=&#34;https://towardsdatascience.com/deeppicar-part-1-102e03c83f2c&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;David Tian&lt;/a&gt; and the hardware sold by Sunfounder&amp;rsquo;s PiCar project. However, some of the installation procedures, codes and algorithms are from 2019 and may or may not work in 2022. In the case that you are another AV enthusiast like me and don&amp;rsquo;t want to waste time trying to figure why the car wont lane center, I will upload all modified codes &lt;a href=&#34;https://github.com/mayuresh-savargaonkar/custom_picar&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;hr&gt;
-&lt;center&gt; Required Hardware &lt;/center&gt; 
-&lt;p&gt;The PiCar hardware can be bought &lt;a href=&#34;https://www.amazon.com/SunFounder-Raspberry-Graphical-Programming-Electronic/dp/B06XWSVLL8&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; for $100 a piece. David Tian does an excellent job of summarizing all necessary hardware. Again though, I wasn&amp;rsquo;t able to find the 18650 batteries on amazon. I simply bought them at &lt;a href=&#34;https://www.batteriesplus.com/productdetails/nure18650=1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BatteriesPlus&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here are some pictures of the assembled cars:&lt;/p&gt;
-&lt;img alt=&#34;&#34; src=&#34;img_2.jpg&#34; width=&#34;300&#34; /&gt;
-&lt;img alt=&#34;&#34; src=&#34;img_3.jpg&#34; width=&#34;300&#34; /&gt;
-&lt;hr&gt;
-&lt;center&gt; Required Programming Skills &lt;/center&gt; 
-&lt;ol&gt;
-&lt;li&gt;Familiarity with Python 3.x; PiP&lt;/li&gt;
-&lt;li&gt;RaspberryPi installations&lt;/li&gt;
-&lt;li&gt;Some familiarity with Linux&lt;/li&gt;
-&lt;li&gt;Familiarity with Numpy, OpenCV, image processing, basic math - &lt;a href=&#34;https://en.wikipedia.org/wiki/Hough_transform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hough Transforms&lt;/a&gt;.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr&gt;
-&lt;center&gt; Conclusion &lt;/center&gt; 
-&lt;p&gt;Thats all for now. Here are some cool &lt;a href=&#34;https://github.com/mayuresh-savargaonkar/custom_picar/tree/master/videos&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;videos&lt;/a&gt;! The cars lane keep and center (almost!). I will upload more content, details and codes soon!&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>VTrackIt: A Synthetic Self-Driving Dataset with Infrastructure and Pooled Vehicle Information</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/vtrackit/</link>
-      <pubDate>Fri, 15 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/vtrackit/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Cruise&#39;s robotaxis blocked Sanfranciso downtown?</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/cruise_block/</link>
-      <pubDate>Fri, 08 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/cruise_block/</guid>
-      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.getcruise.com&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cruise&lt;/a&gt; is one of the leading companies developing autonomous vehicles and robotaxis. They also recently started advertising their &amp;lsquo;Fully autonomous robotaxis&amp;rsquo; in SanFrancisco, CA after receiving a driverless CPUC license. Immediately a few days later we had reports of these robotaxis being pulled over by cops &lt;a href=&#34;https://www.youtube.com/watch?v=1DZL0i51tRs&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;video here.&lt;/a&gt; What happened for the taxis to pull over ? Cruise has been silent for quite a while.&lt;/p&gt;
-&lt;p&gt;On the whole, after reading a bit and consulting with experts, it looks like either a networking issue that is causing the V2X communications to fail or complex mapping error. Either all mapped end destinations were the same or the rasterized HD maps had some bugs. What really went wrong? No one (for now) apart from Cruise knows! Although the issue looks to be mundane at first, there are several implications that one needs to think of -&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;What happens when the fleet expands? Can we have map free solutions?&lt;/li&gt;
-&lt;li&gt;What happens in adverse weather conditions, if the communications fail, will the taxis make &amp;lsquo;safe&amp;rsquo; decisions and avoid such roadblocks?&lt;/li&gt;
-&lt;li&gt;What happens if the remote connections break down ? Can authorities unlock the vehicles and move them until Cruise employees arrive? They arrived within a few hours in the above case!&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Although Cruise is a leading transportation company, I think it still needs to complete a learning curve that Waymo (and May mobility for some part) has undergone. Rather than criticizing Cruise, as always, we (the AV community) shall learn from these issues, develop safer solutions and move ahead! AVs are coming.&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;Additional reading from &lt;a href=&#34;https://www.cnbc.com/2022/07/01/self-driving-cars-from-gms-cruise-block-san-francisco-streets.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CNBC&lt;/a&gt; and &lt;a href=&#34;https://techcrunch.com/2022/06/30/cruise-robotaxis-blocked-traffic-for-hours-on-this-san-francisco-street/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Techcrunch.&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>NHTSA publishes first ever ADAS related crash report, what comes next?</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</link>
-      <pubDate>Thu, 30 Jun 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</guid>
-      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
-&lt;p&gt;As more vehicles are sold with Driver Assistance features, unknown failures are on the rise. The &amp;ldquo;curse of dimensionality&amp;rdquo; critically limits our abilities to dive into the unknown of unknowns!&lt;/p&gt;
-&lt;p&gt;Many questions remain-&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;How do we test AI algorithms in these features ?&lt;/li&gt;
-&lt;li&gt;Can synthetic data help ?&lt;/li&gt;
-&lt;li&gt;How realistic are the current safety metrics?&lt;/li&gt;
-&lt;li&gt;How to verify and validate ? Is ISO 21448 / UL 4600 enough?&lt;/li&gt;
-&lt;li&gt;Can we develop, use and exploit V2I and V2V communications?&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;One thing is certain- we need to critically accelerate the learning from such incidents. How to do that is the pressing question!&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;Actual &lt;a href=&#34;https://www.nhtsa.gov/press-releases/initial-data-release-advanced-vehicle-technologies&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;data&lt;/a&gt; from NHTSA.&lt;/p&gt;
-&lt;p&gt;Original &lt;a href=&#34;https://www.linkedin.com/feed/update/urn:li:activity:6942855578893385728/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;post.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;#selfdriving #autopilot #autonomousdriving #autonomousvehicles #data #safety #wallstreetjournal #ai #algorithms&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>A Novel Neural Network with Gaussian Process Feedback for Modeling the State-of-Charge of Battery Cells</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/nngp/</link>
-      <pubDate>Wed, 27 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/nngp/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Conditional Gaussian Mixture Model for Warranty Claims Forecasting</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/cgmm/</link>
-      <pubDate>Tue, 01 Feb 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/cgmm/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Hybrid Long Short-Term Memory Network for State-of-Charge Estimation of Li-ion Batteries</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/oyewole-2021-hybrid/</link>
-      <pubDate>Mon, 02 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/oyewole-2021-hybrid/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Sparse Autoencoded Long Short-Term Memory Network for State-of-Charge Estimations</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2021-sparse/</link>
-      <pubDate>Mon, 02 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2021-sparse/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>RMOPP: Robust Multi-Objective Post-Processing for Effective Object Detection</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/rmopp/</link>
-      <pubDate>Tue, 09 Feb 2021 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/rmopp/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Cycle-based Recurrent Neural Network for State-of-Charge Estimation of Li-ion Battery Cells</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-cycle/</link>
-      <pubDate>Fri, 07 Aug 2020 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-cycle/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>A Long Short-Term Memory Network for Online State-of-Charge Estimation of Li-ion Battery Cells</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/shi-2020-long/</link>
-      <pubDate>Fri, 07 Aug 2020 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/shi-2020-long/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>An Adaptive Deep Neural Network with Transfer Learning for State-of-Charge Estimations of Battery Cells</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-adaptive/</link>
-      <pubDate>Fri, 07 Aug 2020 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-adaptive/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Keyword Extraction Performance Analysis</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/kumbhar-2019-keyword/</link>
-      <pubDate>Thu, 25 Apr 2019 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/kumbhar-2019-keyword/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Slides</title>
-      <link>https://mayuresh-savargaonkar.github.io/slides/example/</link>
-      <pubDate>Tue, 05 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/slides/example/</guid>
-      <description>&lt;h1 id=&#34;create-slides-in-markdown-with-wowchemy&#34;&gt;Create slides in Markdown with Wowchemy&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://wowchemy.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Wowchemy&lt;/a&gt; | &lt;a href=&#34;https://owchemy.com/docs/managing-content/#create-slides&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Documentation&lt;/a&gt;&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;features&#34;&gt;Features&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Efficiently write slides in Markdown&lt;/li&gt;
-&lt;li&gt;3-in-1: Create, Present, and Publish your slides&lt;/li&gt;
-&lt;li&gt;Supports speaker notes&lt;/li&gt;
-&lt;li&gt;Mobile friendly slides&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;controls&#34;&gt;Controls&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Next: &lt;code&gt;Right Arrow&lt;/code&gt; or &lt;code&gt;Space&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Previous: &lt;code&gt;Left Arrow&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Start: &lt;code&gt;Home&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Finish: &lt;code&gt;End&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Overview: &lt;code&gt;Esc&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Speaker notes: &lt;code&gt;S&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Fullscreen: &lt;code&gt;F&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Zoom: &lt;code&gt;Alt + Click&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://github.com/hakimel/reveal.js#pdf-export&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PDF Export&lt;/a&gt;: &lt;code&gt;E&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;code-highlighting&#34;&gt;Code Highlighting&lt;/h2&gt;
-&lt;p&gt;Inline code: &lt;code&gt;variable&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;Code block:&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;n&#34;&gt;porridge&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;blueberry&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;if&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;porridge&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;==&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;blueberry&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;nb&#34;&gt;print&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;Eating...&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
-&lt;h2 id=&#34;math&#34;&gt;Math&lt;/h2&gt;
-&lt;p&gt;In-line math: $x + y = z$&lt;/p&gt;
-&lt;p&gt;Block math:&lt;/p&gt;
-&lt;p&gt;$$
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mayuresh Savargaonkar</title><link>https://mayuresh-savargaonkar.github.io/</link><atom:link href="https://mayuresh-savargaonkar.github.io/index.xml" rel="self" type="application/rss+xml"/><description>Mayuresh Savargaonkar</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 21 Jun 2024 00:00:00 +0000</lastBuildDate><image><url>https://mayuresh-savargaonkar.github.io/media/icon_hu03f0715a26910b6acfc0d853c045da1e_34977_512x512_fill_lanczos_center_3.png</url><title>Mayuresh Savargaonkar</title><link>https://mayuresh-savargaonkar.github.io/</link></image><item><title>Recent Posts</title><link>https://mayuresh-savargaonkar.github.io/posts/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/posts/</guid><description/></item><item><title>Accomplish&amp;shy;ments</title><link>https://mayuresh-savargaonkar.github.io/accomplishments/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/accomplishments/</guid><description/></item><item><title>Popular Topics</title><link>https://mayuresh-savargaonkar.github.io/tags/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/tags/</guid><description/></item><item><title>Customer Focussed Key Performance Indicators of Electric Vehicle Charging</title><link>https://mayuresh-savargaonkar.github.io/publication/kpi/</link><pubDate>Fri, 21 Jun 2024 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/kpi/</guid><description/></item><item><title>Implementation Guide for Minimum Required Error Codes in Electric Vehicle Charging Infrastructure</title><link>https://mayuresh-savargaonkar.github.io/publication/mrec_impl/</link><pubDate>Fri, 29 Sep 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/mrec_impl/</guid><description/></item><item><title>The ChargeX Consortium publishes its first report!</title><link>https://mayuresh-savargaonkar.github.io/post/mrec/</link><pubDate>Sat, 16 Sep 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/mrec/</guid><description>&lt;p>The flexibility offered by the Open Charge Point Protocol (OCPP) through the introduction of custom error codes also creates its own set of challenges. While the integration of custom error codes allows for enhanced granularity, it also introduces inconsistencies and fragmentation within the overarching diagnostic reporting system. Consequently, these custom error codes add an additional layer of complexity to the already intricate tasks of error reporting, diagnostics, and resolution. The variation in the definition of custom error codes makes it difficult to assess which entity in the charging ecosystem is responsible to correct errors and hinders the implementation of uniform error handling procedures across diverse charging stations and management systems. This results in prolonged resolution times and increased maintenance costs, resulting in decreased charging reliability. The challenge of charging reliability can be a significant obstacle to the widespread adoption of EVs, emphasizing the urgent need for a more robust approach to error handling across the EV charging ecosystem.&lt;/p>
+&lt;p>In this work, we tried delve deeper into this problem and recommend a set of error codes that (ideally) should be implemented by all concerned players in the EV charging ecosystem. This will help us all talk the same language and therefore improve the overall reliability of the EV charging ecosystem and take a step into the exciting EV future of the USA!&lt;/p>
+&lt;p>More details can be see at this &lt;a href="https://inl.gov/content/uploads/2023/07/ChargeX_MREC_Rev5_09.12.23.pdf" target="_blank" rel="noopener">exclusive page&lt;/a>!&lt;/p></description></item><item><title>Recommendations for Minimum Required Error Codes</title><link>https://mayuresh-savargaonkar.github.io/publication/mrec/</link><pubDate>Fri, 15 Sep 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/mrec/</guid><description/></item><item><title>Orthogonal Autoencoder for Long-Term State-of-Charge Forecasting of Li-ion Battery Cells</title><link>https://mayuresh-savargaonkar.github.io/publication/oagnn/</link><pubDate>Tue, 25 Jul 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/oagnn/</guid><description/></item><item><title>We won the best paper award!</title><link>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</link><pubDate>Wed, 21 Jun 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</guid><description>&lt;p>Excited to announce that our team has been awarded the Best Student Paper at the 2023 IEEE Transportation Electrification Conference &amp;amp; Expo (ITEC) 🏆.&lt;/p>
+&lt;p>Kudos to Wael Hassanieh for leading this paper. We continue to make vital contributions to our research on deep orthogonal encodings for long-term forecasting, a crucial step forward in pre-deployment battery cell quality assessment!&lt;/p>
+&lt;p>More details of the paper can be see &lt;a href="https://ieeexplore.ieee.org/abstract/document/10186948" target="_blank" rel="noopener">here&lt;/a>.&lt;/p></description></item><item><title>Custom AI Architectures for Predictive Analytics Using Bayesian Statistics and Deep Learning</title><link>https://mayuresh-savargaonkar.github.io/publication/thesis/</link><pubDate>Wed, 26 Apr 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/thesis/</guid><description/></item><item><title>Uncorrelated Sparse Autoencoder With Long Short-Term Memory for State-of-Charge Estimations in Lithium-Ion Battery Cells</title><link>https://mayuresh-savargaonkar.github.io/publication/usal/</link><pubDate>Wed, 23 Nov 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/usal/</guid><description/></item><item><title>Informs Annual Meeting 2022</title><link>https://mayuresh-savargaonkar.github.io/talk/informs-annual-meeting-2022/</link><pubDate>Sat, 15 Oct 2022 10:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/talk/informs-annual-meeting-2022/</guid><description>&lt;p>This talk was presented at the INFORMS Annual Meeting and was sponsored by the QSR division. Thank you all for attending!&lt;/p></description></item><item><title>I got the Difference Maker award!</title><link>https://mayuresh-savargaonkar.github.io/post/difference_maker/</link><pubDate>Mon, 08 Aug 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/difference_maker/</guid><description>&lt;p>I want to thank the University of Michigan-Dearborn for recognizing me as a 2022 Difference Maker! I am the only graduate student winner for this year! I am truly humbled and honored to receive this prestigious award. I am deeply grateful to my advisor Professor Abdallah Chehade for his positive and continuous guidance.&lt;/p>
+&lt;p>My research on the safety of autonomous and connected vehicles is creating a difference! I try explaining some aspects in this &lt;a href="https://www.youtube.com/watch?v=liHkUn6GrnE" target="_blank" rel="noopener">interview&lt;/a>.&lt;/p>
+&lt;p>More details can be see at this &lt;a href="https://michigandifferencemakers.com/mayuresh_savargaonkar" target="_blank" rel="noopener">exclusive page&lt;/a>!&lt;/p>
+&lt;p>About the award:&lt;/p>
+&lt;p>Annually UM-Dearborn selects student Difference Makers who are at the forefront of their fields. Nominated by faculty and staff, these individuals aren&amp;rsquo;t just outstanding students and alumni, they embody academic and professional achievement, integrity and leadership.&lt;/p>
+&lt;p>Go Blue! Go Dearborn!&lt;/p></description></item><item><title>I Tried Lane Centering!</title><link>https://mayuresh-savargaonkar.github.io/project/deepicar/</link><pubDate>Mon, 18 Jul 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/project/deepicar/</guid><description>&lt;hr>
+&lt;center> Introduction &lt;/center>
+&lt;img alt="" src="LKAS.gif" align="center" />
+&lt;p>Autonomous vehicles have always intrigued me! Until today, I was fortunate to align and work along with excellent minds at the University of Michigan and Ford Motor Company. Although I have a some experience with AV stacks, I never played with hardware - until now.&lt;/p>
+&lt;p>This project was made possible by awesome guides by &lt;a href="https://towardsdatascience.com/deeppicar-part-1-102e03c83f2c" target="_blank" rel="noopener">David Tian&lt;/a> and the hardware sold by Sunfounder&amp;rsquo;s PiCar project. However, some of the installation procedures, codes and algorithms are from 2019 and may or may not work in 2022. In the case that you are another AV enthusiast like me and don&amp;rsquo;t want to waste time trying to figure why the car wont lane center, I will upload all modified codes &lt;a href="https://github.com/mayuresh-savargaonkar/custom_picar" target="_blank" rel="noopener">here&lt;/a>.&lt;/p>
+&lt;hr>
+&lt;center> Required Hardware &lt;/center>
+&lt;p>The PiCar hardware can be bought &lt;a href="https://www.amazon.com/SunFounder-Raspberry-Graphical-Programming-Electronic/dp/B06XWSVLL8" target="_blank" rel="noopener">here&lt;/a> for $100 a piece. David Tian does an excellent job of summarizing all necessary hardware. Again though, I wasn&amp;rsquo;t able to find the 18650 batteries on amazon. I simply bought them at &lt;a href="https://www.batteriesplus.com/productdetails/nure18650=1" target="_blank" rel="noopener">BatteriesPlus&lt;/a>.&lt;/p>
+&lt;p>Here are some pictures of the assembled cars:&lt;/p>
+&lt;img alt="" src="img_2.jpg" width="300" />
+&lt;img alt="" src="img_3.jpg" width="300" />
+&lt;hr>
+&lt;center> Required Programming Skills &lt;/center>
+&lt;ol>
+&lt;li>Familiarity with Python 3.x; PiP&lt;/li>
+&lt;li>RaspberryPi installations&lt;/li>
+&lt;li>Some familiarity with Linux&lt;/li>
+&lt;li>Familiarity with Numpy, OpenCV, image processing, basic math - &lt;a href="https://en.wikipedia.org/wiki/Hough_transform" target="_blank" rel="noopener">Hough Transforms&lt;/a>.&lt;/li>
+&lt;/ol>
+&lt;hr>
+&lt;center> Conclusion &lt;/center>
+&lt;p>Thats all for now. Here are some cool &lt;a href="https://github.com/mayuresh-savargaonkar/custom_picar/tree/master/videos" target="_blank" rel="noopener">videos&lt;/a>! The cars lane keep and center (almost!). I will upload more content, details and codes soon!&lt;/p></description></item><item><title>VTrackIt: A Synthetic Self-Driving Dataset with Infrastructure and Pooled Vehicle Information</title><link>https://mayuresh-savargaonkar.github.io/publication/vtrackit/</link><pubDate>Fri, 15 Jul 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/vtrackit/</guid><description/></item><item><title>Cruise's robotaxis blocked Sanfranciso downtown?</title><link>https://mayuresh-savargaonkar.github.io/post/cruise_block/</link><pubDate>Fri, 08 Jul 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/cruise_block/</guid><description>&lt;h2 id="overview">Overview&lt;/h2>
+&lt;p>&lt;a href="https://www.getcruise.com" target="_blank" rel="noopener">Cruise&lt;/a> is one of the leading companies developing autonomous vehicles and robotaxis. They also recently started advertising their &amp;lsquo;Fully autonomous robotaxis&amp;rsquo; in SanFrancisco, CA after receiving a driverless CPUC license. Immediately a few days later we had reports of these robotaxis being pulled over by cops &lt;a href="https://www.youtube.com/watch?v=1DZL0i51tRs" target="_blank" rel="noopener">video here.&lt;/a> What happened for the taxis to pull over ? Cruise has been silent for quite a while.&lt;/p>
+&lt;p>On the whole, after reading a bit and consulting with experts, it looks like either a networking issue that is causing the V2X communications to fail or complex mapping error. Either all mapped end destinations were the same or the rasterized HD maps had some bugs. What really went wrong? No one (for now) apart from Cruise knows! Although the issue looks to be mundane at first, there are several implications that one needs to think of -&lt;/p>
+&lt;ol>
+&lt;li>What happens when the fleet expands? Can we have map free solutions?&lt;/li>
+&lt;li>What happens in adverse weather conditions, if the communications fail, will the taxis make &amp;lsquo;safe&amp;rsquo; decisions and avoid such roadblocks?&lt;/li>
+&lt;li>What happens if the remote connections break down ? Can authorities unlock the vehicles and move them until Cruise employees arrive? They arrived within a few hours in the above case!&lt;/li>
+&lt;/ol>
+&lt;p>Although Cruise is a leading transportation company, I think it still needs to complete a learning curve that Waymo (and May mobility for some part) has undergone. Rather than criticizing Cruise, as always, we (the AV community) shall learn from these issues, develop safer solutions and move ahead! AVs are coming.&lt;/p>
+&lt;hr>
+&lt;p>Additional reading from &lt;a href="https://www.cnbc.com/2022/07/01/self-driving-cars-from-gms-cruise-block-san-francisco-streets.html" target="_blank" rel="noopener">CNBC&lt;/a> and &lt;a href="https://techcrunch.com/2022/06/30/cruise-robotaxis-blocked-traffic-for-hours-on-this-san-francisco-street/" target="_blank" rel="noopener">Techcrunch.&lt;/a>&lt;/p></description></item><item><title>NHTSA publishes first ever ADAS related crash report, what comes next?</title><link>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</link><pubDate>Thu, 30 Jun 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</guid><description>&lt;h2 id="overview">Overview&lt;/h2>
+&lt;p>As more vehicles are sold with Driver Assistance features, unknown failures are on the rise. The &amp;ldquo;curse of dimensionality&amp;rdquo; critically limits our abilities to dive into the unknown of unknowns!&lt;/p>
+&lt;p>Many questions remain-&lt;/p>
+&lt;ul>
+&lt;li>How do we test AI algorithms in these features ?&lt;/li>
+&lt;li>Can synthetic data help ?&lt;/li>
+&lt;li>How realistic are the current safety metrics?&lt;/li>
+&lt;li>How to verify and validate ? Is ISO 21448 / UL 4600 enough?&lt;/li>
+&lt;li>Can we develop, use and exploit V2I and V2V communications?&lt;/li>
+&lt;/ul>
+&lt;p>One thing is certain- we need to critically accelerate the learning from such incidents. How to do that is the pressing question!&lt;/p>
+&lt;hr>
+&lt;p>Actual &lt;a href="https://www.nhtsa.gov/press-releases/initial-data-release-advanced-vehicle-technologies" target="_blank" rel="noopener">data&lt;/a> from NHTSA.&lt;/p>
+&lt;p>Original &lt;a href="https://www.linkedin.com/feed/update/urn:li:activity:6942855578893385728/" target="_blank" rel="noopener">post.&lt;/a>&lt;/p>
+&lt;p>#selfdriving #autopilot #autonomousdriving #autonomousvehicles #data #safety #wallstreetjournal #ai #algorithms&lt;/p></description></item><item><title>A Novel Neural Network with Gaussian Process Feedback for Modeling the State-of-Charge of Battery Cells</title><link>https://mayuresh-savargaonkar.github.io/publication/nngp/</link><pubDate>Wed, 27 Apr 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/nngp/</guid><description/></item><item><title>Conditional Gaussian Mixture Model for Warranty Claims Forecasting</title><link>https://mayuresh-savargaonkar.github.io/publication/cgmm/</link><pubDate>Tue, 01 Feb 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/cgmm/</guid><description/></item><item><title>A Hybrid Long Short-Term Memory Network for State-of-Charge Estimation of Li-ion Batteries</title><link>https://mayuresh-savargaonkar.github.io/publication/oyewole-2021-hybrid/</link><pubDate>Mon, 02 Aug 2021 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/oyewole-2021-hybrid/</guid><description/></item><item><title>Sparse Autoencoded Long Short-Term Memory Network for State-of-Charge Estimations</title><link>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2021-sparse/</link><pubDate>Mon, 02 Aug 2021 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2021-sparse/</guid><description/></item><item><title>RMOPP: Robust Multi-Objective Post-Processing for Effective Object Detection</title><link>https://mayuresh-savargaonkar.github.io/publication/rmopp/</link><pubDate>Tue, 09 Feb 2021 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/rmopp/</guid><description/></item><item><title>A Cycle-based Recurrent Neural Network for State-of-Charge Estimation of Li-ion Battery Cells</title><link>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-cycle/</link><pubDate>Fri, 07 Aug 2020 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-cycle/</guid><description/></item><item><title>A Long Short-Term Memory Network for Online State-of-Charge Estimation of Li-ion Battery Cells</title><link>https://mayuresh-savargaonkar.github.io/publication/shi-2020-long/</link><pubDate>Fri, 07 Aug 2020 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/shi-2020-long/</guid><description/></item><item><title>An Adaptive Deep Neural Network with Transfer Learning for State-of-Charge Estimations of Battery Cells</title><link>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-adaptive/</link><pubDate>Fri, 07 Aug 2020 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/savargaonkar-2020-adaptive/</guid><description/></item><item><title>Keyword Extraction Performance Analysis</title><link>https://mayuresh-savargaonkar.github.io/publication/kumbhar-2019-keyword/</link><pubDate>Thu, 25 Apr 2019 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/kumbhar-2019-keyword/</guid><description/></item><item><title>Slides</title><link>https://mayuresh-savargaonkar.github.io/slides/example/</link><pubDate>Tue, 05 Feb 2019 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/slides/example/</guid><description>&lt;h1 id="create-slides-in-markdown-with-wowchemy">Create slides in Markdown with Wowchemy&lt;/h1>
+&lt;p>&lt;a href="https://wowchemy.com/" target="_blank" rel="noopener">Wowchemy&lt;/a> | &lt;a href="https://owchemy.com/docs/managing-content/#create-slides" target="_blank" rel="noopener">Documentation&lt;/a>&lt;/p>
+&lt;hr>
+&lt;h2 id="features">Features&lt;/h2>
+&lt;ul>
+&lt;li>Efficiently write slides in Markdown&lt;/li>
+&lt;li>3-in-1: Create, Present, and Publish your slides&lt;/li>
+&lt;li>Supports speaker notes&lt;/li>
+&lt;li>Mobile friendly slides&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="controls">Controls&lt;/h2>
+&lt;ul>
+&lt;li>Next: &lt;code>Right Arrow&lt;/code> or &lt;code>Space&lt;/code>&lt;/li>
+&lt;li>Previous: &lt;code>Left Arrow&lt;/code>&lt;/li>
+&lt;li>Start: &lt;code>Home&lt;/code>&lt;/li>
+&lt;li>Finish: &lt;code>End&lt;/code>&lt;/li>
+&lt;li>Overview: &lt;code>Esc&lt;/code>&lt;/li>
+&lt;li>Speaker notes: &lt;code>S&lt;/code>&lt;/li>
+&lt;li>Fullscreen: &lt;code>F&lt;/code>&lt;/li>
+&lt;li>Zoom: &lt;code>Alt + Click&lt;/code>&lt;/li>
+&lt;li>&lt;a href="https://github.com/hakimel/reveal.js#pdf-export" target="_blank" rel="noopener">PDF Export&lt;/a>: &lt;code>E&lt;/code>&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="code-highlighting">Code Highlighting&lt;/h2>
+&lt;p>Inline code: &lt;code>variable&lt;/code>&lt;/p>
+&lt;p>Code block:&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-python" data-lang="python">&lt;span class="line">&lt;span class="cl">&lt;span class="n">porridge&lt;/span> &lt;span class="o">=&lt;/span> &lt;span class="s2">&amp;#34;blueberry&amp;#34;&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="k">if&lt;/span> &lt;span class="n">porridge&lt;/span> &lt;span class="o">==&lt;/span> &lt;span class="s2">&amp;#34;blueberry&amp;#34;&lt;/span>&lt;span class="p">:&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="nb">print&lt;/span>&lt;span class="p">(&lt;/span>&lt;span class="s2">&amp;#34;Eating...&amp;#34;&lt;/span>&lt;span class="p">)&lt;/span>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;hr>
+&lt;h2 id="math">Math&lt;/h2>
+&lt;p>In-line math: $x + y = z$&lt;/p>
+&lt;p>Block math:&lt;/p>
+&lt;p>$$
 f\left( x \right) = ;\frac{{2\left( {x + 4} \right)\left( {x - 4} \right)}}{{\left( {x + 4} \right)\left( {x + 1} \right)}}
-$$&lt;/p&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;fragments&#34;&gt;Fragments&lt;/h2&gt;
-&lt;p&gt;Make content appear incrementally&lt;/p&gt;
-&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{% fragment %}} One {{% /fragment %}}
+$$&lt;/p>
+&lt;hr>
+&lt;h2 id="fragments">Fragments&lt;/h2>
+&lt;p>Make content appear incrementally&lt;/p>
+&lt;pre tabindex="0">&lt;code>{{% fragment %}} One {{% /fragment %}}
 {{% fragment %}} **Two** {{% /fragment %}}
 {{% fragment %}} Three {{% /fragment %}}
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Press &lt;code&gt;Space&lt;/code&gt; to play!&lt;/p&gt;
-&lt;span class=&#34;fragment &#34; &gt;
-  One
-&lt;/span&gt;
-&lt;span class=&#34;fragment &#34; &gt;
-  &lt;strong&gt;Two&lt;/strong&gt;
-&lt;/span&gt;
-&lt;span class=&#34;fragment &#34; &gt;
-  Three
-&lt;/span&gt;
-&lt;hr&gt;
-&lt;p&gt;A fragment can accept two optional parameters:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;code&gt;class&lt;/code&gt;: use a custom style (requires definition in custom CSS)&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;weight&lt;/code&gt;: sets the order in which a fragment appears&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;speaker-notes&#34;&gt;Speaker Notes&lt;/h2&gt;
-&lt;p&gt;Add speaker notes to your presentation&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-markdown&#34; data-lang=&#34;markdown&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;{{% speaker_note %}}
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;-&lt;/span&gt; Only the speaker can read these notes
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;k&#34;&gt;-&lt;/span&gt; Press &lt;span class=&#34;sb&#34;&gt;`S`&lt;/span&gt; key to view
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  {{% /speaker_note %}}
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Press the &lt;code&gt;S&lt;/code&gt; key to view the speaker notes!&lt;/p&gt;
-&lt;aside class=&#34;notes&#34;&gt;
-  &lt;ul&gt;
-&lt;li&gt;Only the speaker can read these notes&lt;/li&gt;
-&lt;li&gt;Press &lt;code&gt;S&lt;/code&gt; key to view&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;/aside&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;themes&#34;&gt;Themes&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;black: Black background, white text, blue links (default)&lt;/li&gt;
-&lt;li&gt;white: White background, black text, blue links&lt;/li&gt;
-&lt;li&gt;league: Gray background, white text, blue links&lt;/li&gt;
-&lt;li&gt;beige: Beige background, dark text, brown links&lt;/li&gt;
-&lt;li&gt;sky: Blue background, thin dark text, blue links&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;ul&gt;
-&lt;li&gt;night: Black background, thick white text, orange links&lt;/li&gt;
-&lt;li&gt;serif: Cappuccino background, gray text, brown links&lt;/li&gt;
-&lt;li&gt;simple: White background, black text, blue links&lt;/li&gt;
-&lt;li&gt;solarized: Cream-colored background, dark green text, blue links&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-
+&lt;/code>&lt;/pre>&lt;p>Press &lt;code>Space&lt;/code> to play!&lt;/p>
+&lt;span class="fragment " >
+One
+&lt;/span>
+&lt;span class="fragment " >
+&lt;strong>Two&lt;/strong>
+&lt;/span>
+&lt;span class="fragment " >
+Three
+&lt;/span>
+&lt;hr>
+&lt;p>A fragment can accept two optional parameters:&lt;/p>
+&lt;ul>
+&lt;li>&lt;code>class&lt;/code>: use a custom style (requires definition in custom CSS)&lt;/li>
+&lt;li>&lt;code>weight&lt;/code>: sets the order in which a fragment appears&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;h2 id="speaker-notes">Speaker Notes&lt;/h2>
+&lt;p>Add speaker notes to your presentation&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-markdown" data-lang="markdown">&lt;span class="line">&lt;span class="cl">{{% speaker_note %}}
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="k">-&lt;/span> Only the speaker can read these notes
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="k">-&lt;/span> Press &lt;span class="sb">`S`&lt;/span> key to view
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> {{% /speaker_note %}}
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;p>Press the &lt;code>S&lt;/code> key to view the speaker notes!&lt;/p>
+&lt;aside class="notes">
+&lt;ul>
+&lt;li>Only the speaker can read these notes&lt;/li>
+&lt;li>Press &lt;code>S&lt;/code> key to view&lt;/li>
+&lt;/ul>
+&lt;/aside>
+&lt;hr>
+&lt;h2 id="themes">Themes&lt;/h2>
+&lt;ul>
+&lt;li>black: Black background, white text, blue links (default)&lt;/li>
+&lt;li>white: White background, black text, blue links&lt;/li>
+&lt;li>league: Gray background, white text, blue links&lt;/li>
+&lt;li>beige: Beige background, dark text, brown links&lt;/li>
+&lt;li>sky: Blue background, thin dark text, blue links&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;ul>
+&lt;li>night: Black background, thick white text, orange links&lt;/li>
+&lt;li>serif: Cappuccino background, gray text, brown links&lt;/li>
+&lt;li>simple: White background, black text, blue links&lt;/li>
+&lt;li>solarized: Cream-colored background, dark green text, blue links&lt;/li>
+&lt;/ul>
+&lt;hr>
 &lt;section data-noprocess data-shortcode-slide
-  
-      
-      data-background-image=&#34;/media/boards.jpg&#34;
-  &gt;
-
-&lt;h2 id=&#34;custom-slide&#34;&gt;Custom Slide&lt;/h2&gt;
-&lt;p&gt;Customize the slide style and background&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-markdown&#34; data-lang=&#34;markdown&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;{{&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;slide&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;background-image&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;/media/boards.jpg&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;}}
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;{{&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;slide&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;background-color&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;#0000FF&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;}}
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;{{&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;slide&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;class&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;my-style&amp;#34;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;}}
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
-&lt;h2 id=&#34;custom-css-example&#34;&gt;Custom CSS Example&lt;/h2&gt;
-&lt;p&gt;Let&amp;rsquo;s make headers navy colored.&lt;/p&gt;
-&lt;p&gt;Create &lt;code&gt;assets/css/reveal_custom.css&lt;/code&gt; with:&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;reveal&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;section&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;h1&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;reveal&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;section&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;h2&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;,&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nc&#34;&gt;reveal&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;section&lt;/span&gt; &lt;span class=&#34;nt&#34;&gt;h3&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;k&#34;&gt;color&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;:&lt;/span&gt; &lt;span class=&#34;kc&#34;&gt;navy&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
-&lt;h1 id=&#34;questions&#34;&gt;Questions?&lt;/h1&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/wowchemy/wowchemy-hugo-modules/discussions&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Ask&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://wowchemy.com/docs/managing-content/#create-slides&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Documentation&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Energy Generation Solution Using Steam Turbine</title>
-      <link>https://mayuresh-savargaonkar.github.io/publication/turbine/</link>
-      <pubDate>Mon, 13 Apr 2015 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/publication/turbine/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://mayuresh-savargaonkar.github.io/admin/config.yml</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/admin/config.yml</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Skills</title>
-      <link>https://mayuresh-savargaonkar.github.io/skills/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/skills/</guid>
-      <description></description>
-    </item>
-    
-  </channel>
-</rss>
+data-background-image="/media/boards.jpg"
+>
+&lt;h2 id="custom-slide">Custom Slide&lt;/h2>
+&lt;p>Customize the slide style and background&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-markdown" data-lang="markdown">&lt;span class="line">&lt;span class="cl">{{&lt;span class="p">&amp;lt;&lt;/span> &lt;span class="nt">slide&lt;/span> &lt;span class="na">background-image&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="s">&amp;#34;/media/boards.jpg&amp;#34;&lt;/span> &lt;span class="p">&amp;gt;&lt;/span>}}
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">{{&lt;span class="p">&amp;lt;&lt;/span> &lt;span class="nt">slide&lt;/span> &lt;span class="na">background-color&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="s">&amp;#34;#0000FF&amp;#34;&lt;/span> &lt;span class="p">&amp;gt;&lt;/span>}}
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">{{&lt;span class="p">&amp;lt;&lt;/span> &lt;span class="nt">slide&lt;/span> &lt;span class="na">class&lt;/span>&lt;span class="o">=&lt;/span>&lt;span class="s">&amp;#34;my-style&amp;#34;&lt;/span> &lt;span class="p">&amp;gt;&lt;/span>}}
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;hr>
+&lt;h2 id="custom-css-example">Custom CSS Example&lt;/h2>
+&lt;p>Let&amp;rsquo;s make headers navy colored.&lt;/p>
+&lt;p>Create &lt;code>assets/css/reveal_custom.css&lt;/code> with:&lt;/p>
+&lt;div class="highlight">&lt;pre tabindex="0" class="chroma">&lt;code class="language-css" data-lang="css">&lt;span class="line">&lt;span class="cl">&lt;span class="p">.&lt;/span>&lt;span class="nc">reveal&lt;/span> &lt;span class="nt">section&lt;/span> &lt;span class="nt">h1&lt;/span>&lt;span class="o">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="p">.&lt;/span>&lt;span class="nc">reveal&lt;/span> &lt;span class="nt">section&lt;/span> &lt;span class="nt">h2&lt;/span>&lt;span class="o">,&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="p">.&lt;/span>&lt;span class="nc">reveal&lt;/span> &lt;span class="nt">section&lt;/span> &lt;span class="nt">h3&lt;/span> &lt;span class="p">{&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl"> &lt;span class="k">color&lt;/span>&lt;span class="p">:&lt;/span> &lt;span class="kc">navy&lt;/span>&lt;span class="p">;&lt;/span>
+&lt;/span>&lt;/span>&lt;span class="line">&lt;span class="cl">&lt;span class="p">}&lt;/span>
+&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>&lt;hr>
+&lt;h1 id="questions">Questions?&lt;/h1>
+&lt;p>&lt;a href="https://github.com/wowchemy/wowchemy-hugo-modules/discussions" target="_blank" rel="noopener">Ask&lt;/a>&lt;/p>
+&lt;p>&lt;a href="https://wowchemy.com/docs/managing-content/#create-slides" target="_blank" rel="noopener">Documentation&lt;/a>&lt;/p></description></item><item><title>Energy Generation Solution Using Steam Turbine</title><link>https://mayuresh-savargaonkar.github.io/publication/turbine/</link><pubDate>Mon, 13 Apr 2015 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/publication/turbine/</guid><description/></item><item><title/><link>https://mayuresh-savargaonkar.github.io/admin/config.yml</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/admin/config.yml</guid><description/></item><item><title>Skills</title><link>https://mayuresh-savargaonkar.github.io/skills/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/skills/</guid><description/></item></channel></rss>

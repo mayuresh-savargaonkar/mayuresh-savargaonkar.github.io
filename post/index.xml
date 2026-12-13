@@ -1,94 +1,34 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Posts | Mayuresh Savargaonkar</title>
-    <link>https://mayuresh-savargaonkar.github.io/post/</link>
-      <atom:link href="https://mayuresh-savargaonkar.github.io/post/index.xml" rel="self" type="application/rss+xml" />
-    <description>Posts</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
-    <image>
-      <url>https://mayuresh-savargaonkar.github.io/media/icon_hu03f0715a26910b6acfc0d853c045da1e_34977_512x512_fill_lanczos_center_3.png</url>
-      <title>Posts</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/</link>
-    </image>
-    
-    <item>
-      <title>The ChargeX Consortium publishes its first report!</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/mrec/</link>
-      <pubDate>Sat, 16 Sep 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/mrec/</guid>
-      <description>&lt;p&gt;The flexibility offered by the Open Charge Point Protocol (OCPP) through the introduction of custom error codes also creates its own set of challenges. While the integration of custom error codes allows for enhanced granularity, it also introduces inconsistencies and fragmentation within the overarching diagnostic reporting system. Consequently, these custom error codes add an additional layer of complexity to the already intricate tasks of error reporting, diagnostics, and resolution. The variation in the definition of custom error codes makes it difficult to assess which entity in the charging ecosystem is responsible to correct errors and hinders the implementation of uniform error handling procedures across diverse charging stations and management systems. This results in prolonged resolution times and increased maintenance costs, resulting in decreased charging reliability. The challenge of charging reliability can be a significant obstacle to the widespread adoption of EVs, emphasizing the urgent need for a more robust approach to error handling across the EV charging ecosystem.&lt;/p&gt;
-&lt;p&gt;In this work, we tried delve deeper into this problem and recommend a set of error codes that (ideally) should be implemented by all concerned players in the EV charging ecosystem. This will help us all talk the same language and therefore improve the overall reliability of the EV charging ecosystem and take a step into the exciting EV future of the USA!&lt;/p&gt;
-&lt;p&gt;More details can be see at this &lt;a href=&#34;https://inl.gov/content/uploads/2023/07/ChargeX_MREC_Rev5_09.12.23.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;exclusive page&lt;/a&gt;!&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>We won the best paper award!</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</link>
-      <pubDate>Wed, 21 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</guid>
-      <description>&lt;p&gt;Excited to announce that our team has been awarded the Best Student Paper at the 2023 IEEE Transportation Electrification Conference &amp;amp; Expo (ITEC) 🏆.&lt;/p&gt;
-&lt;p&gt;Kudos to Wael Hassanieh for leading this paper. We continue to make vital contributions to our research on deep orthogonal encodings for long-term forecasting, a crucial step forward in pre-deployment battery cell quality assessment!&lt;/p&gt;
-&lt;p&gt;More details of the paper can be see &lt;a href=&#34;https://ieeexplore.ieee.org/abstract/document/10186948&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>I got the Difference Maker award!</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/difference_maker/</link>
-      <pubDate>Mon, 08 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/difference_maker/</guid>
-      <description>&lt;p&gt;I want to thank the University of Michigan-Dearborn for recognizing me as a 2022 Difference Maker! I am the only graduate student winner for this year! I am truly humbled and honored to receive this prestigious award. I am deeply grateful to my advisor Professor Abdallah Chehade for his positive and continuous guidance.&lt;/p&gt;
-&lt;p&gt;My research on the safety of autonomous and connected vehicles is creating a difference! I try explaining some aspects in this &lt;a href=&#34;https://www.youtube.com/watch?v=liHkUn6GrnE&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;interview&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;More details can be see at this &lt;a href=&#34;https://michigandifferencemakers.com/mayuresh_savargaonkar&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;exclusive page&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;About the award:&lt;/p&gt;
-&lt;p&gt;Annually UM-Dearborn selects student Difference Makers who are at the forefront of their fields. Nominated by faculty and staff, these individuals aren&amp;rsquo;t just outstanding students and alumni, they embody academic and professional achievement, integrity and leadership.&lt;/p&gt;
-&lt;p&gt;Go Blue! Go Dearborn!&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Cruise&#39;s robotaxis blocked Sanfranciso downtown?</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/cruise_block/</link>
-      <pubDate>Fri, 08 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/cruise_block/</guid>
-      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.getcruise.com&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cruise&lt;/a&gt; is one of the leading companies developing autonomous vehicles and robotaxis. They also recently started advertising their &amp;lsquo;Fully autonomous robotaxis&amp;rsquo; in SanFrancisco, CA after receiving a driverless CPUC license. Immediately a few days later we had reports of these robotaxis being pulled over by cops &lt;a href=&#34;https://www.youtube.com/watch?v=1DZL0i51tRs&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;video here.&lt;/a&gt; What happened for the taxis to pull over ? Cruise has been silent for quite a while.&lt;/p&gt;
-&lt;p&gt;On the whole, after reading a bit and consulting with experts, it looks like either a networking issue that is causing the V2X communications to fail or complex mapping error. Either all mapped end destinations were the same or the rasterized HD maps had some bugs. What really went wrong? No one (for now) apart from Cruise knows! Although the issue looks to be mundane at first, there are several implications that one needs to think of -&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;What happens when the fleet expands? Can we have map free solutions?&lt;/li&gt;
-&lt;li&gt;What happens in adverse weather conditions, if the communications fail, will the taxis make &amp;lsquo;safe&amp;rsquo; decisions and avoid such roadblocks?&lt;/li&gt;
-&lt;li&gt;What happens if the remote connections break down ? Can authorities unlock the vehicles and move them until Cruise employees arrive? They arrived within a few hours in the above case!&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Although Cruise is a leading transportation company, I think it still needs to complete a learning curve that Waymo (and May mobility for some part) has undergone. Rather than criticizing Cruise, as always, we (the AV community) shall learn from these issues, develop safer solutions and move ahead! AVs are coming.&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;Additional reading from &lt;a href=&#34;https://www.cnbc.com/2022/07/01/self-driving-cars-from-gms-cruise-block-san-francisco-streets.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CNBC&lt;/a&gt; and &lt;a href=&#34;https://techcrunch.com/2022/06/30/cruise-robotaxis-blocked-traffic-for-hours-on-this-san-francisco-street/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Techcrunch.&lt;/a&gt;&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>NHTSA publishes first ever ADAS related crash report, what comes next?</title>
-      <link>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</link>
-      <pubDate>Thu, 30 Jun 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</guid>
-      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
-&lt;p&gt;As more vehicles are sold with Driver Assistance features, unknown failures are on the rise. The &amp;ldquo;curse of dimensionality&amp;rdquo; critically limits our abilities to dive into the unknown of unknowns!&lt;/p&gt;
-&lt;p&gt;Many questions remain-&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;How do we test AI algorithms in these features ?&lt;/li&gt;
-&lt;li&gt;Can synthetic data help ?&lt;/li&gt;
-&lt;li&gt;How realistic are the current safety metrics?&lt;/li&gt;
-&lt;li&gt;How to verify and validate ? Is ISO 21448 / UL 4600 enough?&lt;/li&gt;
-&lt;li&gt;Can we develop, use and exploit V2I and V2V communications?&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;One thing is certain- we need to critically accelerate the learning from such incidents. How to do that is the pressing question!&lt;/p&gt;
-&lt;hr&gt;
-&lt;p&gt;Actual &lt;a href=&#34;https://www.nhtsa.gov/press-releases/initial-data-release-advanced-vehicle-technologies&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;data&lt;/a&gt; from NHTSA.&lt;/p&gt;
-&lt;p&gt;Original &lt;a href=&#34;https://www.linkedin.com/feed/update/urn:li:activity:6942855578893385728/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;post.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;#selfdriving #autopilot #autonomousdriving #autonomousvehicles #data #safety #wallstreetjournal #ai #algorithms&lt;/p&gt;
-</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts | Mayuresh Savargaonkar</title><link>https://mayuresh-savargaonkar.github.io/post/</link><atom:link href="https://mayuresh-savargaonkar.github.io/post/index.xml" rel="self" type="application/rss+xml"/><description>Posts</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><image><url>https://mayuresh-savargaonkar.github.io/media/icon_hu03f0715a26910b6acfc0d853c045da1e_34977_512x512_fill_lanczos_center_3.png</url><title>Posts</title><link>https://mayuresh-savargaonkar.github.io/post/</link></image><item><title>The ChargeX Consortium publishes its first report!</title><link>https://mayuresh-savargaonkar.github.io/post/mrec/</link><pubDate>Sat, 16 Sep 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/mrec/</guid><description>&lt;p>The flexibility offered by the Open Charge Point Protocol (OCPP) through the introduction of custom error codes also creates its own set of challenges. While the integration of custom error codes allows for enhanced granularity, it also introduces inconsistencies and fragmentation within the overarching diagnostic reporting system. Consequently, these custom error codes add an additional layer of complexity to the already intricate tasks of error reporting, diagnostics, and resolution. The variation in the definition of custom error codes makes it difficult to assess which entity in the charging ecosystem is responsible to correct errors and hinders the implementation of uniform error handling procedures across diverse charging stations and management systems. This results in prolonged resolution times and increased maintenance costs, resulting in decreased charging reliability. The challenge of charging reliability can be a significant obstacle to the widespread adoption of EVs, emphasizing the urgent need for a more robust approach to error handling across the EV charging ecosystem.&lt;/p>
+&lt;p>In this work, we tried delve deeper into this problem and recommend a set of error codes that (ideally) should be implemented by all concerned players in the EV charging ecosystem. This will help us all talk the same language and therefore improve the overall reliability of the EV charging ecosystem and take a step into the exciting EV future of the USA!&lt;/p>
+&lt;p>More details can be see at this &lt;a href="https://inl.gov/content/uploads/2023/07/ChargeX_MREC_Rev5_09.12.23.pdf" target="_blank" rel="noopener">exclusive page&lt;/a>!&lt;/p></description></item><item><title>We won the best paper award!</title><link>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</link><pubDate>Wed, 21 Jun 2023 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/itecbestpaper/</guid><description>&lt;p>Excited to announce that our team has been awarded the Best Student Paper at the 2023 IEEE Transportation Electrification Conference &amp;amp; Expo (ITEC) 🏆.&lt;/p>
+&lt;p>Kudos to Wael Hassanieh for leading this paper. We continue to make vital contributions to our research on deep orthogonal encodings for long-term forecasting, a crucial step forward in pre-deployment battery cell quality assessment!&lt;/p>
+&lt;p>More details of the paper can be see &lt;a href="https://ieeexplore.ieee.org/abstract/document/10186948" target="_blank" rel="noopener">here&lt;/a>.&lt;/p></description></item><item><title>I got the Difference Maker award!</title><link>https://mayuresh-savargaonkar.github.io/post/difference_maker/</link><pubDate>Mon, 08 Aug 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/difference_maker/</guid><description>&lt;p>I want to thank the University of Michigan-Dearborn for recognizing me as a 2022 Difference Maker! I am the only graduate student winner for this year! I am truly humbled and honored to receive this prestigious award. I am deeply grateful to my advisor Professor Abdallah Chehade for his positive and continuous guidance.&lt;/p>
+&lt;p>My research on the safety of autonomous and connected vehicles is creating a difference! I try explaining some aspects in this &lt;a href="https://www.youtube.com/watch?v=liHkUn6GrnE" target="_blank" rel="noopener">interview&lt;/a>.&lt;/p>
+&lt;p>More details can be see at this &lt;a href="https://michigandifferencemakers.com/mayuresh_savargaonkar" target="_blank" rel="noopener">exclusive page&lt;/a>!&lt;/p>
+&lt;p>About the award:&lt;/p>
+&lt;p>Annually UM-Dearborn selects student Difference Makers who are at the forefront of their fields. Nominated by faculty and staff, these individuals aren&amp;rsquo;t just outstanding students and alumni, they embody academic and professional achievement, integrity and leadership.&lt;/p>
+&lt;p>Go Blue! Go Dearborn!&lt;/p></description></item><item><title>Cruise's robotaxis blocked Sanfranciso downtown?</title><link>https://mayuresh-savargaonkar.github.io/post/cruise_block/</link><pubDate>Fri, 08 Jul 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/cruise_block/</guid><description>&lt;h2 id="overview">Overview&lt;/h2>
+&lt;p>&lt;a href="https://www.getcruise.com" target="_blank" rel="noopener">Cruise&lt;/a> is one of the leading companies developing autonomous vehicles and robotaxis. They also recently started advertising their &amp;lsquo;Fully autonomous robotaxis&amp;rsquo; in SanFrancisco, CA after receiving a driverless CPUC license. Immediately a few days later we had reports of these robotaxis being pulled over by cops &lt;a href="https://www.youtube.com/watch?v=1DZL0i51tRs" target="_blank" rel="noopener">video here.&lt;/a> What happened for the taxis to pull over ? Cruise has been silent for quite a while.&lt;/p>
+&lt;p>On the whole, after reading a bit and consulting with experts, it looks like either a networking issue that is causing the V2X communications to fail or complex mapping error. Either all mapped end destinations were the same or the rasterized HD maps had some bugs. What really went wrong? No one (for now) apart from Cruise knows! Although the issue looks to be mundane at first, there are several implications that one needs to think of -&lt;/p>
+&lt;ol>
+&lt;li>What happens when the fleet expands? Can we have map free solutions?&lt;/li>
+&lt;li>What happens in adverse weather conditions, if the communications fail, will the taxis make &amp;lsquo;safe&amp;rsquo; decisions and avoid such roadblocks?&lt;/li>
+&lt;li>What happens if the remote connections break down ? Can authorities unlock the vehicles and move them until Cruise employees arrive? They arrived within a few hours in the above case!&lt;/li>
+&lt;/ol>
+&lt;p>Although Cruise is a leading transportation company, I think it still needs to complete a learning curve that Waymo (and May mobility for some part) has undergone. Rather than criticizing Cruise, as always, we (the AV community) shall learn from these issues, develop safer solutions and move ahead! AVs are coming.&lt;/p>
+&lt;hr>
+&lt;p>Additional reading from &lt;a href="https://www.cnbc.com/2022/07/01/self-driving-cars-from-gms-cruise-block-san-francisco-streets.html" target="_blank" rel="noopener">CNBC&lt;/a> and &lt;a href="https://techcrunch.com/2022/06/30/cruise-robotaxis-blocked-traffic-for-hours-on-this-san-francisco-street/" target="_blank" rel="noopener">Techcrunch.&lt;/a>&lt;/p></description></item><item><title>NHTSA publishes first ever ADAS related crash report, what comes next?</title><link>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</link><pubDate>Thu, 30 Jun 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/post/nhtsa_probe/</guid><description>&lt;h2 id="overview">Overview&lt;/h2>
+&lt;p>As more vehicles are sold with Driver Assistance features, unknown failures are on the rise. The &amp;ldquo;curse of dimensionality&amp;rdquo; critically limits our abilities to dive into the unknown of unknowns!&lt;/p>
+&lt;p>Many questions remain-&lt;/p>
+&lt;ul>
+&lt;li>How do we test AI algorithms in these features ?&lt;/li>
+&lt;li>Can synthetic data help ?&lt;/li>
+&lt;li>How realistic are the current safety metrics?&lt;/li>
+&lt;li>How to verify and validate ? Is ISO 21448 / UL 4600 enough?&lt;/li>
+&lt;li>Can we develop, use and exploit V2I and V2V communications?&lt;/li>
+&lt;/ul>
+&lt;p>One thing is certain- we need to critically accelerate the learning from such incidents. How to do that is the pressing question!&lt;/p>
+&lt;hr>
+&lt;p>Actual &lt;a href="https://www.nhtsa.gov/press-releases/initial-data-release-advanced-vehicle-technologies" target="_blank" rel="noopener">data&lt;/a> from NHTSA.&lt;/p>
+&lt;p>Original &lt;a href="https://www.linkedin.com/feed/update/urn:li:activity:6942855578893385728/" target="_blank" rel="noopener">post.&lt;/a>&lt;/p>
+&lt;p>#selfdriving #autopilot #autonomousdriving #autonomousvehicles #data #safety #wallstreetjournal #ai #algorithms&lt;/p></description></item></channel></rss>

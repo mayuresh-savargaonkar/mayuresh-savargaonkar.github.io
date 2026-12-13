@@ -1,46 +1,22 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>LKAS | Mayuresh Savargaonkar</title>
-    <link>https://mayuresh-savargaonkar.github.io/tag/lkas/</link>
-      <atom:link href="https://mayuresh-savargaonkar.github.io/tag/lkas/index.xml" rel="self" type="application/rss+xml" />
-    <description>LKAS</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 18 Jul 2022 00:00:00 +0000</lastBuildDate>
-    <image>
-      <url>https://mayuresh-savargaonkar.github.io/media/icon_hu03f0715a26910b6acfc0d853c045da1e_34977_512x512_fill_lanczos_center_3.png</url>
-      <title>LKAS</title>
-      <link>https://mayuresh-savargaonkar.github.io/tag/lkas/</link>
-    </image>
-    
-    <item>
-      <title>I Tried Lane Centering!</title>
-      <link>https://mayuresh-savargaonkar.github.io/project/deepicar/</link>
-      <pubDate>Mon, 18 Jul 2022 00:00:00 +0000</pubDate>
-      <guid>https://mayuresh-savargaonkar.github.io/project/deepicar/</guid>
-      <description>&lt;hr&gt;
-&lt;center&gt; Introduction &lt;/center&gt;
-&lt;img alt=&#34;&#34; src=&#34;LKAS.gif&#34; align=&#34;center&#34; /&gt;
-&lt;p&gt;Autonomous vehicles have always intrigued me! Until today, I was fortunate to align and work along with excellent minds at the University of Michigan and Ford Motor Company. Although I have a some experience with AV stacks, I never played with hardware - until now.&lt;/p&gt;
-&lt;p&gt;This project was made possible by awesome guides by &lt;a href=&#34;https://towardsdatascience.com/deeppicar-part-1-102e03c83f2c&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;David Tian&lt;/a&gt; and the hardware sold by Sunfounder&amp;rsquo;s PiCar project. However, some of the installation procedures, codes and algorithms are from 2019 and may or may not work in 2022. In the case that you are another AV enthusiast like me and don&amp;rsquo;t want to waste time trying to figure why the car wont lane center, I will upload all modified codes &lt;a href=&#34;https://github.com/mayuresh-savargaonkar/custom_picar&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;hr&gt;
-&lt;center&gt; Required Hardware &lt;/center&gt; 
-&lt;p&gt;The PiCar hardware can be bought &lt;a href=&#34;https://www.amazon.com/SunFounder-Raspberry-Graphical-Programming-Electronic/dp/B06XWSVLL8&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;here&lt;/a&gt; for $100 a piece. David Tian does an excellent job of summarizing all necessary hardware. Again though, I wasn&amp;rsquo;t able to find the 18650 batteries on amazon. I simply bought them at &lt;a href=&#34;https://www.batteriesplus.com/productdetails/nure18650=1&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BatteriesPlus&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here are some pictures of the assembled cars:&lt;/p&gt;
-&lt;img alt=&#34;&#34; src=&#34;img_2.jpg&#34; width=&#34;300&#34; /&gt;
-&lt;img alt=&#34;&#34; src=&#34;img_3.jpg&#34; width=&#34;300&#34; /&gt;
-&lt;hr&gt;
-&lt;center&gt; Required Programming Skills &lt;/center&gt; 
-&lt;ol&gt;
-&lt;li&gt;Familiarity with Python 3.x; PiP&lt;/li&gt;
-&lt;li&gt;RaspberryPi installations&lt;/li&gt;
-&lt;li&gt;Some familiarity with Linux&lt;/li&gt;
-&lt;li&gt;Familiarity with Numpy, OpenCV, image processing, basic math - &lt;a href=&#34;https://en.wikipedia.org/wiki/Hough_transform&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Hough Transforms&lt;/a&gt;.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr&gt;
-&lt;center&gt; Conclusion &lt;/center&gt; 
-&lt;p&gt;Thats all for now. Here are some cool &lt;a href=&#34;https://github.com/mayuresh-savargaonkar/custom_picar/tree/master/videos&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;videos&lt;/a&gt;! The cars lane keep and center (almost!). I will upload more content, details and codes soon!&lt;/p&gt;
-</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>LKAS | Mayuresh Savargaonkar</title><link>https://mayuresh-savargaonkar.github.io/tag/lkas/</link><atom:link href="https://mayuresh-savargaonkar.github.io/tag/lkas/index.xml" rel="self" type="application/rss+xml"/><description>LKAS</description><generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 18 Jul 2022 00:00:00 +0000</lastBuildDate><image><url>https://mayuresh-savargaonkar.github.io/media/icon_hu03f0715a26910b6acfc0d853c045da1e_34977_512x512_fill_lanczos_center_3.png</url><title>LKAS</title><link>https://mayuresh-savargaonkar.github.io/tag/lkas/</link></image><item><title>I Tried Lane Centering!</title><link>https://mayuresh-savargaonkar.github.io/project/deepicar/</link><pubDate>Mon, 18 Jul 2022 00:00:00 +0000</pubDate><guid>https://mayuresh-savargaonkar.github.io/project/deepicar/</guid><description>&lt;hr>
+&lt;center> Introduction &lt;/center>
+&lt;img alt="" src="LKAS.gif" align="center" />
+&lt;p>Autonomous vehicles have always intrigued me! Until today, I was fortunate to align and work along with excellent minds at the University of Michigan and Ford Motor Company. Although I have a some experience with AV stacks, I never played with hardware - until now.&lt;/p>
+&lt;p>This project was made possible by awesome guides by &lt;a href="https://towardsdatascience.com/deeppicar-part-1-102e03c83f2c" target="_blank" rel="noopener">David Tian&lt;/a> and the hardware sold by Sunfounder&amp;rsquo;s PiCar project. However, some of the installation procedures, codes and algorithms are from 2019 and may or may not work in 2022. In the case that you are another AV enthusiast like me and don&amp;rsquo;t want to waste time trying to figure why the car wont lane center, I will upload all modified codes &lt;a href="https://github.com/mayuresh-savargaonkar/custom_picar" target="_blank" rel="noopener">here&lt;/a>.&lt;/p>
+&lt;hr>
+&lt;center> Required Hardware &lt;/center>
+&lt;p>The PiCar hardware can be bought &lt;a href="https://www.amazon.com/SunFounder-Raspberry-Graphical-Programming-Electronic/dp/B06XWSVLL8" target="_blank" rel="noopener">here&lt;/a> for $100 a piece. David Tian does an excellent job of summarizing all necessary hardware. Again though, I wasn&amp;rsquo;t able to find the 18650 batteries on amazon. I simply bought them at &lt;a href="https://www.batteriesplus.com/productdetails/nure18650=1" target="_blank" rel="noopener">BatteriesPlus&lt;/a>.&lt;/p>
+&lt;p>Here are some pictures of the assembled cars:&lt;/p>
+&lt;img alt="" src="img_2.jpg" width="300" />
+&lt;img alt="" src="img_3.jpg" width="300" />
+&lt;hr>
+&lt;center> Required Programming Skills &lt;/center>
+&lt;ol>
+&lt;li>Familiarity with Python 3.x; PiP&lt;/li>
+&lt;li>RaspberryPi installations&lt;/li>
+&lt;li>Some familiarity with Linux&lt;/li>
+&lt;li>Familiarity with Numpy, OpenCV, image processing, basic math - &lt;a href="https://en.wikipedia.org/wiki/Hough_transform" target="_blank" rel="noopener">Hough Transforms&lt;/a>.&lt;/li>
+&lt;/ol>
+&lt;hr>
+&lt;center> Conclusion &lt;/center>
+&lt;p>Thats all for now. Here are some cool &lt;a href="https://github.com/mayuresh-savargaonkar/custom_picar/tree/master/videos" target="_blank" rel="noopener">videos&lt;/a>! The cars lane keep and center (almost!). I will upload more content, details and codes soon!&lt;/p></description></item></channel></rss>
